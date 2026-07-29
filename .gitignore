@@ -10,4 +10,4 @@ Train/
 Test/
 
 # Mac junk
-.DS_Store
+git branch -M main
